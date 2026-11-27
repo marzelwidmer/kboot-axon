@@ -10,4 +10,4 @@ class KbootAxon
 fun main(args: Array<String>) {
 	runApplication<KbootAxon>(*args)
 	println(UUID.randomUUID())
-}
+
